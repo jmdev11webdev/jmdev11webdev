@@ -30,7 +30,7 @@ Duevora helps professionals stay organized, reduce administrative work, improve 
 
 **Currently deployed in Public Beta**, Duevora is under continuous development and improvement, supported by ongoing research, data analysis, user feedback, and data-informed decisions to build a more reliable, scalable, and practical SaaS solution.
 
-**[🌐 Explore Duevora](https://duevora.vercel.app)** · **[🚀 Try the Platform](https://duevora.laravel.cloud)**
+**[🚀 Try the Platform](https://duevora.laravel.cloud)**
 
 ---
 ## 📬 Inquiries?
