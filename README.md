@@ -6,7 +6,7 @@ Coding isn't just a hobby. It's about building a strong foundation in **software
 
 I'm continuously learning, building, and solving real-world problems through software development.
 
-## 🌐 Web Portfolios
+## 🌐 Websites
 
 | Vercel | Netlify |
 |:---:|:---:|
