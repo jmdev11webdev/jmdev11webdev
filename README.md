@@ -14,5 +14,5 @@ I am a passionate developer who is driven by enthusiasm and curiosity and dives 
 
 | Repository | Live Project | Portfolio / Website |
 | :--- | :--- | :--- |
-| [jmdev11webdev/mydevportal](https://github.com/jmdev11webdev/mydevportal) | [duevora.laravel.cloud](https://duevora.laravel.cloud) | [jmlahorra.vercel.app](https://jmlahorra.vercel.app) |
+| [jmdev11webdev/mydevportal](https://github.com/jmdev11webdev/mydevportal) Temporarily stopped | [duevora.laravel.cloud](https://duevora.laravel.cloud) | [jmlahorra.vercel.app](https://jmlahorra.vercel.app) |
 | [jmdev11webdev/elephpant](https://github.com/jmdev11webdev/elephpant) | [financiblitz.laravel.cloud](https://financiblitz.laravel.cloud) | [jmlahorra-sds.vercel.app](https://jmlahorra-sds.vercel.app) |
