@@ -1,2 +1,2 @@
-> jmlahorra.
-> building systems and apps with php, laravel, and nativephp.
+> jmlahorra. <br>
+> building systems and apps with PHP and Laravel.
